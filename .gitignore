@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.Python
+capture.jpg
+capture_*.jpg
+
+# Données personnelles / entraînement
+data/profiles/*
+!data/profiles/.gitkeep
+models/lbph.yml
+models/gallery.npz
+models/labels.json
+models/*.onnx
+!models/.gitkeep
